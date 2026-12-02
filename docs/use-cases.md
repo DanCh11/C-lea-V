@@ -26,3 +26,16 @@
 - Once the changes are completed user can click `[Export]`
 - The edited copy converts to PDF
 - User chooses the save location
+
+
+# Development Layer
+
+## Content Comparison 
+- Upload job description
+- Extract content into a `Map<>` with `enum Criteria` as `key` and `class Block` as value
+- Upload CV
+- The context is saved in `class Segment` with `enum Section` and a `String text`. 
+  Where section is a label mechanism to identify the placement origin of the segment. E.g (`SKILLS`, `Experience ACME`).
+- The Segments are compared with job description
+- A label is determined from `WEAK`, `MEDIUM`, `STRONG` to define the match of the segment
+- An overall matching percentage is provided at the end
